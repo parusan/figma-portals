@@ -1,0 +1,27 @@
+{
+    "name": "Figma Portal",
+    "id": "1550765411586992198",
+    "api": "1.0.0",
+    "main": "dist/code.js",
+    "ui": "dist/index.html",
+    "capabilities": [],
+    "enableProposedApi": false,
+    "documentAccess": "dynamic-page",
+    "editorType": [
+      "figma",
+      "figjam",
+      "slides"
+    ],
+    "networkAccess": {
+      "allowedDomains": ["none"]
+    },
+  "menu": [
+    { "name": "Open Portal Panel", "command": "show-panel" },
+    { "name": "Jump to Portal 1 - P1", "command": "jump-portal-1" },
+    { "name": "Jump to Portal 2 - P2", "command": "jump-portal-2" },
+    { "name": "Jump to Portal 3 - P3", "command": "jump-portal-3" },
+    { "name": "Jump to Portal 4 - P4", "command": "jump-portal-4" },
+    { "name": "Jump to Portal 5 - P5", "command": "jump-portal-5" },
+    { "name": "Jump Back to Previous - PB", "command": "back-to-previous" }
+  ]
+  }
